@@ -44,6 +44,6 @@ Të dhënat ruhen në shfletuesin lokal.
 Aplikacioni nuk përdor ende
 server ose bazë të dhënash SQL.
 ## Autor
-vIKTORIA DERVISHI
+VIKTORIA DERVISHI
 ## Lënda
 Inxhinieri Programesh
