@@ -11,9 +11,6 @@ CSS dhe JavaScript.
 - Programimi me JavaScript
 - Menaxhimi i studentëve
 - Ruajtja lokale e të dhënave
-
-Përgatiti:MSc.Erland Alla 89
-
 - Testimi dhe dokumentimi
 ## Funksionalitetet
 - Regjistrimi i studentëve
@@ -42,7 +39,7 @@ docs/TESTIMI.md
 ## Kufizimet
 Të dhënat ruhen në shfletuesin lokal.
 
-Përgatiti:MSc.Erland Alla 90
+
 
 Aplikacioni nuk përdor ende
 server ose bazë të dhënash SQL.
